@@ -15,5 +15,5 @@
 * Vercel: [lst v4](https://raw.githubusercontent.com/wavy-cat/podkop-allow-lists/refs/heads/master/subnets/v4/vercel.lst) | [lst v6*](https://raw.githubusercontent.com/wavy-cat/podkop-allow-lists/refs/heads/master/subnets/v6/vercel.lst)
 * Railway: [lst v4](https://raw.githubusercontent.com/wavy-cat/podkop-allow-lists/refs/heads/master/subnets/v4/railway.lst) | [lst v6*](https://raw.githubusercontent.com/wavy-cat/podkop-allow-lists/refs/heads/master/subnets/v6/railway.lst)
 
-> [!INFO]
+> [!NOTE]
 > Подсети со звёздочкой на практике не используются сервисами, а потому использовать их нет никакого смысла.
